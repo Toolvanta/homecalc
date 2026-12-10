@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Home Interior and Moving",
   tagline: "Free Home Interior and Moving tools that run in your browser",
   description: "Home Interior and Moving for home owners and renters doing up a home: Tile quantity calculator, Paint quantity calculator, Furniture fit planner, Wallpaper roll calculator, Curtain fabric calculator, Moving cost estimator, Ceiling fan size guide, False ceiling cost calculator, Room flooring cost comparer, Kitchen cabinet cost estimator, Moving checklist printable. Free tools that run in your browser — your files never leave your device.",
-  url: "https://homecalc.netlify.app",
+  url: "https://toolvanta-homecalc.netlify.app",
   theme: { accent: "#d3ea7b" },
   tools: [
     { slug: "", name: "Tile quantity calculator", description: "Tile quantity calculator — Floor and wall tiles. Free, private and works in your browser; nothing is uploaded." },

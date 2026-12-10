@@ -1,4 +1,4 @@
-# Home Interior and Moving (homecalc.netlify.app)
+# Home Interior and Moving (toolvanta-homecalc.netlify.app)
 
 Home Interior and Moving is a free, browser-only set of planners for people doing up a home or moving into one: how many tiles, how much paint, will the sofa fit, what the false ceiling will cost and what the move itself will cost. It is written for home owners and renters in Pakistan first, and for anyone who buys tiles by the box and paint by the tin. This README is the build prompt: an AI agent handed only this file must be able to finish the site to a high standard.
 
@@ -7,7 +7,7 @@ Home Interior and Moving is a free, browser-only set of planners for people doin
 | Item | Detail |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://homecalc.netlify.app |
+| Live URL | https://toolvanta-homecalc.netlify.app |
 | Category | E. Home, Building & Farm |
 | Sister projects | buildcalc (Construction Calculator), solarcalc (Energy and Solar), farmcalc (Agriculture Tools) |
 | Local dev port | 4188 (`npm run dev`, http://localhost:4188) |
@@ -20,7 +20,7 @@ Home Interior and Moving is a free, browser-only set of planners for people doin
 
 ## 2. Prompt for the AI agent
 
-You are building Home Interior and Moving at homecalc.netlify.app: 11 planners for redoing a home and moving house. One tool, the Moving cost estimator at `/moving-cost-estimator/`, is finished; the Tile quantity calculator lives at `/` and is the home page tool. Your job is to finish the 10 coming-soon tools, bring the finished one up to the same standard, apply the identity in section 5, translate the site into 10 languages and make every page rank.
+You are building Home Interior and Moving at toolvanta-homecalc.netlify.app: 11 planners for redoing a home and moving house. One tool, the Moving cost estimator at `/moving-cost-estimator/`, is finished; the Tile quantity calculator lives at `/` and is the home page tool. Your job is to finish the 10 coming-soon tools, bring the finished one up to the same standard, apply the identity in section 5, translate the site into 10 languages and make every page rank.
 
 The users are home owners and renters, not trades people. They stand in a room with a measuring tape and a phone. They want a number they can take to a shop (boxes of tiles, litres of paint, metres of fabric, rolls of wallpaper), a cost they can compare between options, and a clear answer to "will it fit". Results must name the thing to buy in the units the shop sells, show how much spare is included and why, and be easy to send to a family member.
 
@@ -646,4 +646,4 @@ English stays at the root. Ten locales use prefixes: `es` Spanish, `pt` Portugue
 - [ ] Lighthouse CI 95 or more in every category on home and three tool pages.
 - [ ] Legal pages, cookie policy listing every `homecalc:` key, and the sponsor list on every tool.
 - [ ] Two blog posts published with verified figures.
-- [ ] Deployed to https://homecalc.netlify.app and checked on a phone.
+- [ ] Deployed to https://toolvanta-homecalc.netlify.app and checked on a phone.
